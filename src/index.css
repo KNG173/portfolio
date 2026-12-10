@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: dark --default;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #131522;
+    color: #F8FAFC;
+    overflow-x: hidden;
+  }
+}
+
+/* La forme organique de la photo inspirée de la vidéo */
+.hero-blob {
+  border-radius: 62% 38% 46% 54% / 60% 44% 56% 40%;
+}
+
+@keyframes preloader-sweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(300%);
+  }
+}
+
+.animate-preloader-sweep {
+  animation: preloader-sweep 2s infinite ease-in-out;
+}
