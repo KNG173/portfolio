@@ -62,20 +62,6 @@ export function ContactAndFooter() {
           <div>
             &copy; 2026 <strong className="text-slate-200">{PROFILE.fullName}</strong> — KNG Group & SYNEXIS
           </div>
-          <div className="flex items-center gap-4">
-            <a
-              href={PROFILE.githubUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="hover:text-amber-400 transition-colors inline-flex items-center gap-1.5"
-            >
-              <Code2 className="w-3.5 h-3.5" />
-              <span>GitHub</span>
-            </a>
-            <span className="font-mono text-[11px] text-slate-500">
-              Vite • React • TypeScript • Tailwind CSS • DaisyUI
-            </span>
-          </div>
         </div>
       </footer>
     </>
