@@ -18,7 +18,7 @@ export const PROFILE = {
   logoIconUrl: "/icon.png",
   role: "Étudiant en L3 Génie Informatique (UPN) & Porteur de KNG Group / SYNEXIS",
   heroBio:
-    "Passionné par le développement logiciel et les technologies numériques, Je conçois des solutions numériques concrètes comme Inventra, Lectio, ScolarTrack et Biz Luxury, et je suis ouvert a une collaboration et a un paténariat.",
+    "Passionné par le développement logiciel et les technologies numériques, je conçois des solutions numériques concrètes comme Inventra, Lectio, ScolarTrack et Biz Luxury, et je suis ouvert à une collaboration et à un partenariat.",
   email: "nganduenock23@gmail.com",
   phones: ["+243 979 950 158", "+243 848 151 078"],
   location: "Kinshasa, RDC",
@@ -37,6 +37,19 @@ export const PROJECTS: ProjectItem[] = [
     details:
       "Projet personnel en cours de concrétisation au sein de ma démarche entrepreneuriale (SYNEXIS / KNG Group), pensé pour remplacer la gestion manuelle par un outil clair et structuré.",
     tags: ["Python", "Django / Next.js", "PostgreSQL", "SaaS"],
+    videos: ["/inventra/demo-1.mp4"],
+    images: [
+      "/inventra/screen.png",
+      "/inventra/screen1.png",
+      "/inventra/screen2.png",
+      "/inventra/screen3.png",
+      "/inventra/screen4.png",
+      "/inventra/screen5.png",
+      "/inventra/screen6.png",
+      "/inventra/screen7.png",
+      "/inventra/screen8.png",
+      "/inventra/screen9.png",
+    ],
   },
   {
     id: "lectio",
@@ -48,6 +61,15 @@ export const PROJECTS: ProjectItem[] = [
     details:
       "Application dédiée à la lecture et à l'écoute de documents numériques (PDF, Word, PowerPoint), offrant le choix entre un traitement en mode local et un traitement côté serveur.",
     tags: ["PDF / Word / PPT", "Audio", "Mode local & serveur"],
+    images: [
+      "/lectio/screen.png",
+      "/lectio/screen1.png",
+      "/lectio/screen2.png",
+      "/lectio/screen3.png",
+      "/lectio/screen4.png",
+      "/lectio/screen5.png",
+      "/lectio/screen6.png",
+    ],
   },
   {
     id: "scolartrack",
@@ -59,6 +81,7 @@ export const PROJECTS: ProjectItem[] = [
     details:
       "Outil conçu pour faciliter l'accès aux informations sur les bourses d'études grâce à une recherche structurée et accessible.",
     tags: ["Next.js", "SQL / Prisma", "Recherche"],
+    videos: ["/scholartrack/demo-1.mp4"],
   },
   {
     id: "biz-luxury",
